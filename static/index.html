@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="CyberGuard AI — cybersecurity awareness and educational analysis tools.">
+  <title>CyberGuard AI | Cybersecurity Assistant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="shell">
+  <aside class="sidebar">
+    <a class="brand" href="#" data-page="home"><span class="brand-icon">⬡</span><span>CyberGuard<span class="accent">AI</span><small>CYBERSECURITY PLATFORM</small></span></a>
+    <div class="nav-label">WORKSPACE</div>
+    <button class="nav active" data-page="home"><span>⌂</span> Overview</button>
+    <button class="nav" data-page="url"><span>◎</span> URL Scanner</button>
+    <button class="nav" data-page="email"><span>✉</span> Email Analyzer</button>
+    <button class="nav" data-page="chat"><span>✧</span> AI Assistant</button>
+    <button class="nav" data-page="password"><span>▤</span> Password Checker</button>
+    <div class="nav-label learn-label">LEARNING</div>
+    <button class="nav" data-page="learn"><span>▣</span> Cyber Academy</button>
+    <div class="sidebar-bottom"><div class="secure-dot"></div><div><b>Security awareness mode</b><small>Educational tools · Not a guarantee</small></div></div>
+  </aside>
+  <main class="main">
+    <header class="topbar"><div><span class="eyebrow">CYBERSECURITY / WORKSPACE</span><h1 id="pageTitle">Overview</h1></div><div class="top-right"><span class="status-pill"><i></i><span id="apiStatus">Checking AI...</span></span><div class="avatar">CG</div></div></header>
+    <section class="page active" id="page-home">
+      <div class="hero"><div class="hero-copy"><span class="tag">✦ AI-POWERED SECURITY AWARENESS</span><h2>Stay one step<br>ahead of <em>cyber threats.</em></h2><p>Understand suspicious links, review messages, and build safer digital habits with your AI cybersecurity companion.</p><button class="primary" data-page="url">Start a URL scan <span>→</span></button></div><div class="hero-art"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="shield">⬡<b>✓</b></div><div class="float-card fc-one"> <i></i> Threat awareness <b>ACTIVE</b></div><div class="float-card fc-two">✦ AI assistant <b>READY</b></div></div></div>
+      <div class="section-heading"><div><span class="eyebrow">YOUR SECURITY TOOLKIT</span><h2>Explore the platform</h2></div><span class="muted">Choose a tool to get started</span></div>
+      <div class="tool-grid">
+        <button class="tool-card" data-page="url"><span class="tool-icon cyan">◎</span><b>URL Scanner</b><p>Review a link for common suspicious patterns.</p><span class="card-link">Analyze URL ↗</span></button>
+        <button class="tool-card" data-page="email"><span class="tool-icon purple">✉</span><b>Email Analyzer</b><p>Look for common phishing signs in a message.</p><span class="card-link">Analyze message ↗</span></button>
+        <button class="tool-card" data-page="chat"><span class="tool-icon blue">✧</span><b>AI Assistant</b><p>Ask questions about safer online practices.</p><span class="card-link">Ask a question ↗</span></button>
+        <button class="tool-card" data-page="password"><span class="tool-icon green">▤</span><b>Password Checker</b><p>Get local strength feedback without uploading it.</p><span class="card-link">Check password ↗</span></button>
+      </div>
+      <div class="notice"><span>ⓘ</span><div><b>Important safety note</b><p>These tools provide educational guidance, not professional threat intelligence. Never enter real passwords, one-time codes, or private information into the analyzers.</p></div></div>
+    </section>
+    <section class="page" id="page-url"><div class="panel"><div class="panel-head"><div><span class="eyebrow">LINK INSPECTION</span><h2>AI URL Scanner</h2><p>Check a URL string for common warning signs. The destination is not opened.</p></div><span class="big-icon cyan">◎</span></div><label for="urlInput">Website URL</label><div class="input-row"><input id="urlInput" placeholder="https://example.com" autocomplete="off"><button class="primary" id="scanUrl">Analyze URL →</button></div><p class="helper">Tip: Do not paste links that contain personal access tokens or private query data.</p><div id="urlResult" class="result hidden"></div></div></section>
+    <section class="page" id="page-email"><div class="panel"><div class="panel-head"><div><span class="eyebrow">MESSAGE INSPECTION</span><h2>Email & Message Analyzer</h2><p>Review text for possible phishing clues and safer next steps.</p></div><span class="big-icon purple">✉</span></div><label for="emailInput">Email or message text</label><textarea id="emailInput" rows="8" placeholder="Paste the message text here. Remove names, email addresses, phone numbers and other private details first."></textarea><button class="primary" id="scanEmail">Analyze message →</button><div id="emailResult" class="result hidden"></div></div></section>
+    <section class="page" id="page-chat"><div class="panel chat-panel"><div class="panel-head"><div><span class="eyebrow">YOUR CYBERSECURITY COMPANION</span><h2>Ask CyberGuard AI</h2><p>Learn about cybersecurity, privacy, and safer browsing.</p></div><span class="big-icon blue">✧</span></div><div class="chat-log" id="chatLog"><div class="bubble bot">Hi! I’m CyberGuard AI. Ask me about phishing, passwords, multi-factor authentication, privacy, or online safety.</div></div><div class="chat-compose"><input id="chatInput" placeholder="Ask a cybersecurity question..."><button class="primary" id="sendChat">Send ↑</button></div><p class="helper">AI responses can be inaccurate. Do not share passwords or personal information.</p></div></section>
+    <section class="page" id="page-password"><div class="panel"><div class="panel-head"><div><span class="eyebrow">LOCAL-ONLY CHECK</span><h2>Password Strength Checker</h2><p>Feedback is calculated in your browser. Your input is never sent to the server.</p></div><span class="big-icon green">▤</span></div><label for="passwordInput">Test password (use a made-up example)</label><input id="passwordInput" type="password" placeholder="Enter a sample password" autocomplete="off"><div class="strength-track"><div id="strengthBar"></div></div><div class="strength-row"><b id="strengthLabel">Not checked</b><span id="strengthScore">0 / 5</span></div><ul id="passwordTips" class="tips"><li>Use a unique passphrase for every account.</li><li>Never test your actual password on a website.</li></ul><button class="secondary" id="togglePassword">Show / hide sample</button></div></section>
+    <section class="page" id="page-learn"><div class="section-heading"><div><span class="eyebrow">BUILD YOUR DEFENCES</span><h2>Cyber Academy</h2><p class="muted">Short lessons to build safer digital habits.</p></div></div><div class="lesson-grid"><article class="lesson"><span class="lesson-number">01 / BASICS</span><h3>Recognize phishing</h3><p>Phishing messages try to trick people into revealing information or clicking unsafe links. Be cautious of unexpected urgency, mismatched domains, and requests for codes.</p></article><article class="lesson"><span class="lesson-number">02 / ACCOUNTS</span><h3>Protect your accounts</h3><p>Use unique passwords, a reputable password manager, and multi-factor authentication. Never share one-time codes, even with someone claiming to be support.</p></article><article class="lesson"><span class="lesson-number">03 / BROWSING</span><h3>Browse more safely</h3><p>Keep your browser and operating system updated. Check the exact domain, avoid unexpected downloads, and use trusted sources for software.</p></article></div><div class="quiz panel"><span class="eyebrow">QUICK KNOWLEDGE CHECK</span><h2>What should you do with an unexpected message asking for your one-time login code?</h2><div id="quizOptions"><button class="quiz-option" data-correct="false">Reply with the code if the sender sounds official.</button><button class="quiz-option" data-correct="true">Do not share it; verify the request using an official channel.</button><button class="quiz-option" data-correct="false">Post it in a group to ask if it is real.</button></div><p id="quizFeedback" class="helper"></p></div></section>
+    <footer>CYBERGUARD AI <span>Educational project · Use responsibly</span></footer>
+  </main>
+</div>
+<div id="toast" class="toast"></div><script src="/static/app.js"></script>
+</body></html>
